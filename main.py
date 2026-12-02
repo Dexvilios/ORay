@@ -14,7 +14,7 @@ from concurrent.futures import ThreadPoolExecutor
 # ==========================================
 SRC_FILE = "src.txt"
 OUTPUT_FILE = "sub/sub"
-BRAND_NAME = "FanTel"
+BRAND_NAME = "FORay"
 MAX_THREADS = 50
 
 # مسیر فایل‌های دیتابیس آفلاین
