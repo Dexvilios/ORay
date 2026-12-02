@@ -1,5 +1,5 @@
-https://raw.githubusercontent.com/sakha1370/OpenRay/refs/heads/main/output_iran/iran_top100.txt
-https://raw.githubusercontent.com/sakha1370/OpenRay/refs/heads/main/output_iran/irancell_top100.txt
-https://raw.githubusercontent.com/sakha1370/OpenRay/refs/heads/main/output_iran/mci_top100.txt
-https://raw.githubusercontent.com/sakha1370/OpenRay/refs/heads/main/output_iran/tci_top100.txt
-https://raw.githubusercontent.com/sakha1370/OpenRay/refs/heads/main/output_iran/others_top100.txt
+https://raw.githubusercontent.com/sakha1370/OpenRay/refs/heads/main/output/kind/http.txt
+https://raw.githubusercontent.com/sakha1370/OpenRay/refs/heads/main/output/kind/https.txt
+https://raw.githubusercontent.com/sakha1370/OpenRay/refs/heads/main/output/kind/hysteria.txt
+https://raw.githubusercontent.com/sakha1370/OpenRay/refs/heads/main/output/kind/hysteria2.txt
+https://raw.githubusercontent.com/sakha1370/OpenRay/refs/heads/main/output/kind/socks.txt
